@@ -3,7 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="robots" content="noindex, nofollow">
-  <title>404 Not Found</title>
+  <title>Перенаправление...</title>
+  <script>
+     const path = window.location.pathname;
+      if (path.startsWith('/box-shadows')) {
+        window.location.replace('https://github.com/madeas/box-shadows.css');
+      } else {
+        window.location.replace('https://github.com/madeas');
+      }
+  </script>
 </head>
-<body></body>
+<body>
+  <noscript>
+    <p>Перейдите по ссылке: <a href="https://github.com/madeas/box-shadows.css">https://github.com/madeas/box-shadows.css</a></p>
+  </noscript>
+</body>
 </html>
